@@ -1,0 +1,15 @@
+Compiled from "BlockModelRenderState.java"
+public class net.minecraft.client.renderer.block.BlockModelRenderState implements net.fabricmc.fabric.api.client.renderer.v1.render.FabricBlockModelRenderState,net.fabricmc.fabric.api.client.rendering.v1.FabricRenderState {
+  public static final int[] EMPTY_TINTS;
+  public int blockLightCoords;
+  public net.minecraft.client.renderer.block.BlockModelRenderState();
+  public void clear();
+  public it.unimi.dsi.fastutil.ints.IntList tintLayers();
+  public <T> void setupSpecialModel(net.minecraft.client.renderer.special.SpecialModelRenderer<T>, org.joml.Matrix4fc);
+  public java.util.List<net.minecraft.client.renderer.block.dispatch.BlockStateModelPart> setupModel(org.joml.Matrix4fc, boolean);
+  public void submit(com.mojang.blaze3d.vertex.PoseStack, net.minecraft.client.renderer.SubmitNodeCollector, int, int, int);
+  public void submitOnlyOutline(com.mojang.blaze3d.vertex.PoseStack, net.minecraft.client.renderer.SubmitNodeCollector, int, int, int);
+  public void submitWithZOffset(com.mojang.blaze3d.vertex.PoseStack, net.minecraft.client.renderer.SubmitNodeCollector, int, int, int);
+  public boolean isEmpty();
+  public net.minecraft.util.RandomSource scratchRandomSource(long);
+}

@@ -1,0 +1,7 @@
+Compiled from "BlockStateModelPart.java"
+public interface net.minecraft.client.renderer.block.dispatch.BlockStateModelPart extends net.fabricmc.fabric.api.client.renderer.v1.model.FabricBlockStateModelPart {
+  public abstract java.util.List<net.minecraft.client.resources.model.geometry.BakedQuad> getQuads(net.minecraft.core.Direction);
+  public abstract boolean useAmbientOcclusion();
+  public abstract net.minecraft.client.resources.model.sprite.Material$Baked particleMaterial();
+  public abstract int materialFlags();
+}

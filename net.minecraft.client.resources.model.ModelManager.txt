@@ -1,0 +1,12 @@
+Compiled from "ModelManager.java"
+public class net.minecraft.client.resources.model.ModelManager implements net.minecraft.server.packs.resources.PreparableReloadListener,net.fabricmc.fabric.api.client.model.loading.v1.FabricModelManager {
+  public net.minecraft.client.resources.model.ModelManager(net.minecraft.client.color.block.BlockColors, net.minecraft.client.resources.model.sprite.AtlasManager, net.minecraft.client.renderer.PlayerSkinRenderCache);
+  public net.minecraft.client.renderer.item.ItemModel getItemModel(net.minecraft.resources.Identifier);
+  public net.minecraft.client.renderer.item.ClientItem$Properties getItemProperties(net.minecraft.resources.Identifier);
+  public net.minecraft.client.renderer.block.BlockStateModelSet getBlockStateModelSet();
+  public net.minecraft.client.renderer.block.BlockModelSet getBlockModelSet();
+  public net.minecraft.client.renderer.block.FluidStateModelSet getFluidStateModelSet();
+  public final java.util.concurrent.CompletableFuture<java.lang.Void> reload(net.minecraft.server.packs.resources.PreparableReloadListener$SharedState, java.util.concurrent.Executor, net.minecraft.server.packs.resources.PreparableReloadListener$PreparationBarrier, java.util.concurrent.Executor);
+  public boolean requiresRender(net.minecraft.world.level.block.state.BlockState, net.minecraft.world.level.block.state.BlockState);
+  public java.util.function.Supplier<net.minecraft.client.model.geom.EntityModelSet> entityModels();
+}

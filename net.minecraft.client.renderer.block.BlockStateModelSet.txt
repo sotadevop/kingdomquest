@@ -1,0 +1,7 @@
+Compiled from "BlockStateModelSet.java"
+public class net.minecraft.client.renderer.block.BlockStateModelSet implements net.fabricmc.fabric.api.client.renderer.v1.model.FabricBlockStateModelSet {
+  public net.minecraft.client.renderer.block.BlockStateModelSet(java.util.Map<net.minecraft.world.level.block.state.BlockState, net.minecraft.client.renderer.block.dispatch.BlockStateModel>, net.minecraft.client.renderer.block.dispatch.BlockStateModel);
+  public net.minecraft.client.renderer.block.dispatch.BlockStateModel get(net.minecraft.world.level.block.state.BlockState);
+  public net.minecraft.client.renderer.block.dispatch.BlockStateModel missingModel();
+  public net.minecraft.client.resources.model.sprite.Material$Baked getParticleMaterial(net.minecraft.world.level.block.state.BlockState);
+}

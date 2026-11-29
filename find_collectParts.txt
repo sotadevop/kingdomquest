@@ -1,0 +1,7 @@
+net/minecraft/client/renderer/LevelRenderer.class
+net/minecraft/client/renderer/block/ModelBlockRenderer.class
+net/minecraft/client/renderer/block/dispatch/BlockStateModel.class
+net/minecraft/client/renderer/block/dispatch/SingleVariant.class
+net/minecraft/client/renderer/block/dispatch/WeightedVariants.class
+net/minecraft/client/renderer/block/dispatch/multipart/MultiPartModel.class
+net/minecraft/client/renderer/block/model/BlockStateModelWrapper.class

@@ -1,0 +1,13 @@
+net/minecraft/client/renderer/block/BlockModelResolver.class
+net/minecraft/client/renderer/entity/AbstractMinecartRenderer.class
+net/minecraft/client/renderer/entity/CopperGolemRenderer.class
+net/minecraft/client/renderer/entity/DisplayRenderer.class
+net/minecraft/client/renderer/entity/EndermanRenderer.class
+net/minecraft/client/renderer/entity/EntityRendererProvider$Context.class
+net/minecraft/client/renderer/entity/IronGolemRenderer.class
+net/minecraft/client/renderer/entity/ItemFrameRenderer.class
+net/minecraft/client/renderer/entity/MushroomCowRenderer.class
+net/minecraft/client/renderer/entity/SnowGolemRenderer.class
+net/minecraft/client/renderer/entity/SulfurCubeRenderer.class
+net/minecraft/client/renderer/entity/TntRenderer.class
+net/minecraft/client/resources/model/ModelManager.class
